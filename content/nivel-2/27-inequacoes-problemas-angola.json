@@ -1,0 +1,214 @@
+{
+ "subject": "inequacoes",
+ "topic_title": "Problemas com inequações",
+ "topic_slug": "inequacoes-problemas",
+ "lesson_title": "Problemas de Angola com inequações",
+ "lesson_slug": "inequacoes-problemas-angola",
+ "summary": "Traduz situações reais (Kz, táxi, água, energia) para inequações e resolve-as.",
+ "minutes": 35,
+ "blocks": {
+  "introduction": "**Objetivos:** traduzir linguagem corrente para inequações, resolver e interpretar o resultado no contexto, arredondando corretamente. **Pré-requisitos:** inequações do 1.º e do 2.º grau.\n\nNo mercado, no candongueiro ou na conta da água: quase sempre queremos saber **até quanto** podemos gastar ou **a partir de quando** compensa.",
+  "intuition": "**Passos:**\n\n1) **Lê** e identifica a incógnita (o que se pergunta?).\n\n2) **Traduz as palavras:**\n\n$$\\begin{array}{ll}\\text{no máximo, até, não mais de}&\\le\\\\ \\text{no mínimo, pelo menos}&\\ge\\\\ \\text{menos de, abaixo de}&<\\\\ \\text{mais de, acima de}&>\\end{array}$$\n\n3) **Escreve** a inequação.\n\n4) **Resolve.**\n\n5) **Interpreta:** se a incógnita conta objetos (cadernos, sacos), a resposta é **inteira**: no máximo arredonda-se para **baixo**; no mínimo, para **cima**.\n\n6) **Responde** com unidades (Kz, km, kWh).\n\nExemplo (táxi): 300 Kz + 150 Kz/km, com 1 500 Kz. $300+150k\\le1500\\Rightarrow k\\le8$. Máximo 8 km.\n\nExemplo (comparar planos): A: $2000+30x$; B: $500+50x$. A é mais barato se $2000+30x<500+50x$, isto é, $x>75$. A partir de 76 kWh.\n\nExemplo (lucro): receita $1100x$ maior que custo $800x+6000$ dá $x>20$: pelo menos 21 unidades.\n\n**Verificação:** substitui o valor-limite e o seguinte.\n\n**Erros comuns:** esquecer o custo fixo; arredondar para o lado errado; confundir ‘no mínimo’ com ‘mais de’.",
+  "definition": "Em problemas, **‘no máximo’** equivale a $\\le$ e **‘no mínimo’** a $\\ge$. Se a incógnita for um número de objetos, a solução é inteira.",
+  "formulas": "$$\\text{custo fixo}+\\text{custo variável}\\cdot x\\ \\le\\ \\text{orçamento}\\qquad\\text{lucro}>0\\iff\\text{receita}>\\text{custo}$$",
+  "worked_example": "**Exemplo 1.** 5 000 Kz, cadernos a 450 Kz: $450n\\le5000$, $n\\le11$.\n\n**Exemplo 2.** Táxi: $300+150k\\le1500$, $k\\le8$.\n\n**Exemplo 3.** Média: $\\frac{12+15+x}{3}\\ge14$, $x\\ge15$.\n\n**Exemplo 4.** Planos: $2000+30x<500+50x$, $x\\ge76$ kWh.\n\n**Exemplo 5.** Retângulo: $4x+12\\le60$, $x\\le12$ m.\n\n**Exemplo 6.** Lucro: $300x>6000$, $x\\ge21$ unidades.",
+  "guided_exercise": "Resolve connosco: **‘Uma lojista tem 60 000 Kz. Cada garrafão de óleo custa 4 800 Kz. Quantos pode comprar, no máximo?’**\n\n1) $n$ = número de garrafões.\n\n2) $4800n\\le60000$.\n\n3) $n\\le12{,}5$.\n\n4) São objetos inteiros: 12 garrafões.",
+  "independent_exercise": "Chegou a tua vez. Resolve os exercícios sem pressa e usa **Verificar** para confirmar. Se errares, não faz mal: lê a resolução passo a passo, percebe onde o raciocínio escorregou e tenta outra vez. É assim que se aprende de verdade.",
+  "challenge": "**Desafio.** Um técnico cobra 5 000 Kz de deslocação mais 2 500 Kz por hora. Outro cobra 1 000 Kz de deslocação mais 3 000 Kz por hora. A partir de quantas horas o primeiro fica mais barato?",
+  "assessment": "Consideras a competência dominada quando consegues: (1) traduzir expressões como no máximo e pelo menos; (2) escrever a inequação do problema; (3) resolver e arredondar no sentido correto; (4) interpretar com unidades; (5) comparar duas opções."
+ },
+ "exercises": [
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.problemas",
+   "statement": "Tens 5 000 Kz e cada caderno custa 450 Kz. Quantos cadernos podes comprar, no máximo?",
+   "options": null,
+   "answer": {
+    "value": "11",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "450n ≤ 5000 → n ≤ 11,1; máximo 11.",
+   "steps": [
+    "Divide e arredonda para baixo."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.problemas",
+   "statement": "Um táxi cobra 300 Kz de bandeirada mais 150 Kz por km. Com 1 500 Kz, qual é o máximo de km inteiros?",
+   "options": null,
+   "answer": {
+    "value": "8",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "150k ≤ 1200 → k ≤ 8.",
+   "steps": [
+    "Desconta a bandeirada."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.problemas",
+   "statement": "Precisas de pelo menos 18 pontos e cada exercício vale 4. Qual é o mínimo de exercícios certos?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "4n ≥ 18 → n ≥ 4,5 → 5.",
+   "steps": [
+    "Arredonda para cima."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.problemas",
+   "statement": "Um saco de arroz custa 12 500 Kz. Com 80 000 Kz, quantos sacos podes comprar, no máximo?",
+   "options": null,
+   "answer": {
+    "value": "6",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "n ≤ 6,4 → 6.",
+   "steps": [
+    "Divide por 12 500."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.problemas",
+   "statement": "Um pacote de dados custa 2 000 Kz fixos mais 25 Kz por MB extra. Com 3 500 Kz, quantos MB extra, no máximo?",
+   "options": null,
+   "answer": {
+    "value": "60",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "25m ≤ 1500 → m ≤ 60.",
+   "steps": [
+    "Desconta os 2 000 fixos."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.problemas",
+   "statement": "A conta de água tem 800 Kz fixos mais 120 Kz por m³. Para não passar de 3 000 Kz, qual é o máximo de m³ inteiros?",
+   "options": null,
+   "answer": {
+    "value": "18",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "120v ≤ 2200 → v ≤ 18,3 → 18.",
+   "steps": [
+    "Desconta o fixo."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.problemas",
+   "statement": "Tiveste 12 e 15 em dois testes. Que nota mínima inteira precisas no 3.º para a média ser pelo menos 14?",
+   "options": null,
+   "answer": {
+    "value": "15",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "27 + x ≥ 42 → x ≥ 15.",
+   "steps": [
+    "Média = soma/3."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.problemas",
+   "statement": "O plano A custa 2 000 Kz + 30 Kz/kWh e o plano B custa 500 Kz + 50 Kz/kWh. A partir de quantos kWh (inteiros) o plano A fica mais barato?",
+   "options": null,
+   "answer": {
+    "value": "76",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "1500 < 20x → x > 75 → 76.",
+   "steps": [
+    "Compara A < B."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.problemas",
+   "statement": "Um retângulo tem largura $x$ e comprimento $x+6$, com perímetro no máximo 60 m. Qual é o maior $x$ inteiro?",
+   "options": null,
+   "answer": {
+    "value": "12",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "4x + 12 ≤ 60 → x ≤ 12.",
+   "steps": [
+    "Perímetro = 2(l + c)."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.problemas",
+   "statement": "Compras a 800 Kz cada unidade, tens 6 000 Kz de transporte e vendes a 1 100 Kz. Quantas unidades, no mínimo, para teres lucro?",
+   "options": null,
+   "answer": {
+    "value": "21",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "300x > 6000 → x > 20 → 21.",
+   "steps": [
+    "Receita > custo."
+   ]
+  },
+  {
+   "type": "multiple_choice",
+   "difficulty": 3,
+   "competency": "inequacoes.problemas",
+   "statement": "‘A turma tem no máximo 35 alunos’ escreve-se:",
+   "options": [
+    {
+     "id": "a",
+     "label": "$n\\le35$"
+    },
+    {
+     "id": "b",
+     "label": "$n<35$"
+    },
+    {
+     "id": "c",
+     "label": "$n\\ge35$"
+    },
+    {
+     "id": "d",
+     "label": "$n>35$"
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "tolerance": 0,
+   "explanation": "‘No máximo’ inclui o próprio valor: n ≤ 35.",
+   "steps": [
+    "Máximo = ≤."
+   ]
+  }
+ ]
+}

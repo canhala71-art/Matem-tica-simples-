@@ -1,0 +1,212 @@
+{
+ "subject": "inequacoes",
+ "topic_title": "Inequações — princípios",
+ "topic_slug": "inequacoes-principios",
+ "lesson_title": "Desigualdades e princípios de equivalência",
+ "lesson_slug": "inequacoes-principios-equivalencia",
+ "summary": "Aprende o que é uma inequação e a regra que inverte o sentido da desigualdade.",
+ "minutes": 30,
+ "blocks": {
+  "introduction": "**Objetivos:** distinguir equação de inequação, aplicar os princípios aditivo e multiplicativo e saber quando o sentido se inverte. **Pré-requisitos:** equações do 1.º grau, números inteiros e a recta numérica.\n\nUm táxi só pode gastar até 1 500 Kz: aqui não há um valor exato, há **muitos valores possíveis**. É isso que uma inequação descreve.",
+  "intuition": "Uma **inequação** compara duas expressões com $<$, $\\le$, $>$ ou $\\ge$. A sua solução é, em geral, **um conjunto de valores**, não um só.\n\n**Princípio aditivo:** somar ou subtrair o mesmo número aos dois membros **mantém** o sentido. De $x+3>7$ obtém-se $x>4$.\n\n**Princípio multiplicativo:** multiplicar ou dividir os dois membros por um número **positivo** mantém o sentido; por um número **negativo** **inverte-o**.\n\nPorquê? Com $2<5$, multiplicar por $-1$ dá $-2$ e $-5$, e $-2>-5$. Os números ficaram em ordem contrária na recta.\n\nExemplo: $-2x>6$. Divide por $-2$ e inverte: $x<-3$.\n\n**Verificação:** escolhe um número da solução (por exemplo $-4$) e substitui: $-2\\cdot(-4)=8>6$ ✓. Escolhe outro de fora (por exemplo $0$): $0>6$ é falso ✓.\n\n**Casos especiais:** quando se chega a algo sempre verdadeiro ($1>0$) a solução são **todos** os números; quando se chega a algo falso ($1<0$) **não há solução**.\n\n**Erros comuns:** não inverter o sentido ao dividir por negativo; trocar $<$ por $\\le$; tratar a inequação como equação e dar um só valor.",
+  "definition": "Uma **inequação** é uma desigualdade com incógnita. Duas inequações são **equivalentes** se têm o mesmo conjunto-solução.",
+  "formulas": "$$a<b\\Rightarrow a+c<b+c\\qquad a<b,\\ c>0\\Rightarrow ac<bc\\qquad a<b,\\ c<0\\Rightarrow ac>bc$$",
+  "worked_example": "**Exemplo 1.** $x+3>7\\Rightarrow x>4$.\n\n**Exemplo 2.** $2x<9\\Rightarrow x<4{,}5$ (dividir por 2, positivo).\n\n**Exemplo 3.** $-2x>6\\Rightarrow x<-3$ (dividir por $-2$ inverte).\n\n**Exemplo 4.** $-x\\le5\\Rightarrow x\\ge-5$.\n\n**Exemplo 5.** $-4x+1>13\\Rightarrow-4x>12\\Rightarrow x<-3$.\n\n**Exemplo 6.** $x+1>x$ é verdadeira para todo o $x$: solução $\\mathbb{R}$.",
+  "guided_exercise": "Resolve connosco: **$-3x+2\\le11$.**\n\n1) Subtrai 2: $-3x\\le9$.\n\n2) Divide por $-3$ **e inverte**: $x\\ge-3$.\n\n3) Verifica com $x=0$: $2\\le11$ ✓; com $x=-5$: $17\\le11$ é falso ✓.",
+  "independent_exercise": "Chegou a tua vez. Resolve os exercícios sem pressa e usa **Verificar** para confirmar. Se errares, não faz mal: lê a resolução passo a passo, percebe onde o raciocínio escorregou e tenta outra vez. É assim que se aprende de verdade.",
+  "challenge": "**Desafio.** Explica com números porque é que $-3<2$ mas $-3\\cdot(-1)>2\\cdot(-1)$. Depois resolve $-6x>-24$.",
+  "assessment": "Consideras a competência dominada quando consegues: (1) distinguir equação e inequação; (2) aplicar o princípio aditivo; (3) aplicar o multiplicativo e inverter quando preciso; (4) verificar uma solução com um valor de teste; (5) reconhecer impossíveis e sempre verdadeiras."
+ },
+ "exercises": [
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.principios",
+   "statement": "Qual é o menor inteiro que satisfaz $x+3>7$?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x + 3 > 7 → x > 4; o menor inteiro é 5.",
+   "steps": [
+    "Subtrai 3 aos dois membros."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.principios",
+   "statement": "Qual é o maior inteiro que satisfaz $x-2<5$?",
+   "options": null,
+   "answer": {
+    "value": "6",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x − 2 < 5 → x < 7; o maior inteiro é 6.",
+   "steps": [
+    "Soma 2 aos dois membros."
+   ]
+  },
+  {
+   "type": "true_false",
+   "difficulty": 1,
+   "competency": "inequacoes.principios",
+   "statement": "Somar o mesmo número aos dois membros de uma desigualdade mantém o sentido.",
+   "options": null,
+   "answer": {
+    "boolean": true
+   },
+   "tolerance": 0,
+   "explanation": "Somar ou subtrair o mesmo número nunca altera o sentido.",
+   "steps": [
+    "Princípio aditivo."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.principios",
+   "statement": "Qual é o maior inteiro que satisfaz $2x<9$?",
+   "options": null,
+   "answer": {
+    "value": "4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x < 4,5; o maior inteiro é 4.",
+   "steps": [
+    "Divide por 2 (positivo)."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.principios",
+   "statement": "Qual é o menor inteiro que satisfaz $3x\\ge10$?",
+   "options": null,
+   "answer": {
+    "value": "4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x ≥ 10/3 ≈ 3,33; o menor inteiro é 4.",
+   "steps": [
+    "Divide por 3."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.principios",
+   "statement": "Qual é o maior inteiro que satisfaz $-2x>6$?",
+   "options": null,
+   "answer": {
+    "value": "-4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "Dividir por −2 inverte o sentido: x < −3; o maior inteiro é −4.",
+   "steps": [
+    "Divisão por número negativo inverte."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.principios",
+   "statement": "Qual é o menor inteiro que satisfaz $-x\\le5$?",
+   "options": null,
+   "answer": {
+    "value": "-5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "Multiplicar por −1 inverte: x ≥ −5.",
+   "steps": [
+    "Multiplica por −1."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.principios",
+   "statement": "Quantos inteiros satisfazem $-3<x\\le4$?",
+   "options": null,
+   "answer": {
+    "value": "7",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "Os inteiros são −2, −1, 0, 1, 2, 3, 4.",
+   "steps": [
+    "Exclui −3, inclui 4."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.principios",
+   "statement": "Qual é o maior inteiro que satisfaz $-4x+1>13$?",
+   "options": null,
+   "answer": {
+    "value": "-4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "−4x > 12 → x < −3 (inverteu); maior inteiro −4.",
+   "steps": [
+    "Subtrai 1; depois divide por −4."
+   ]
+  },
+  {
+   "type": "multiple_choice",
+   "difficulty": 3,
+   "competency": "inequacoes.principios",
+   "statement": "Resolver $-5x<20$ dá:",
+   "options": [
+    {
+     "id": "a",
+     "label": "$x>-4$"
+    },
+    {
+     "id": "b",
+     "label": "$x<-4$"
+    },
+    {
+     "id": "c",
+     "label": "$x>4$"
+    },
+    {
+     "id": "d",
+     "label": "$x<4$"
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "tolerance": 0,
+   "explanation": "Divide por −5 e inverte o sentido: x > −4.",
+   "steps": [
+    "Número negativo inverte."
+   ]
+  },
+  {
+   "type": "true_false",
+   "difficulty": 2,
+   "competency": "inequacoes.principios",
+   "statement": "Se $a<b$ então $-a<-b$.",
+   "options": null,
+   "answer": {
+    "boolean": false
+   },
+   "tolerance": 0,
+   "explanation": "Multiplicar por −1 inverte o sentido: −a > −b. Exemplo: 2 < 5 mas −2 > −5.",
+   "steps": [
+    "Testa com 2 e 5."
+   ]
+  }
+ ]
+}

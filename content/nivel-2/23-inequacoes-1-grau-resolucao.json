@@ -1,0 +1,214 @@
+{
+ "subject": "inequacoes",
+ "topic_title": "Inequações do 1.º grau",
+ "topic_slug": "inequacoes-1-grau",
+ "lesson_title": "Inequações do 1.º grau: parênteses, frações e dois membros",
+ "lesson_slug": "inequacoes-1-grau-resolucao",
+ "summary": "Resolve inequações do 1.º grau com parênteses, frações e incógnita nos dois membros.",
+ "minutes": 35,
+ "blocks": {
+  "introduction": "**Objetivos:** resolver inequações do 1.º grau seguindo uma ordem fixa de passos e escrever o conjunto-solução. **Pré-requisitos:** princípios de equivalência das inequações e resolução de equações do 1.º grau.\n\nResolver uma inequação é como resolver uma equação, com **um cuidado extra**: o sentido da desigualdade.",
+  "intuition": "**Método em 5 passos:**\n\n1) **Elimina denominadores** multiplicando pelo m.m.c. (positivo, não inverte).\n\n2) **Elimina parênteses** (propriedade distributiva).\n\n3) **Separa** os termos com $x$ de um lado e os números do outro (mudando o sinal ao trocar de lado).\n\n4) **Reduz** termos semelhantes: $ax<b$.\n\n5) **Divide por $a$** — se $a<0$, **inverte o sentido**.\n\nExemplo: $4x-3<2x+9$. Passa $2x$: $2x-3<9$. Passa $-3$: $2x<12$. Divide: $x<6$.\n\nExemplo com parênteses: $2(x-3)\\le x+4\\Rightarrow2x-6\\le x+4\\Rightarrow x\\le10$.\n\nExemplo com frações: $\\frac{x}{2}+\\frac{x}{3}<5$. Multiplica por 6: $3x+2x<30$, logo $5x<30$, $x<6$.\n\n**Solução em intervalo:** $x<6$ escreve-se $]-\\infty,6[$.\n\n**Casos especiais:** se desaparecer $x$ e ficar algo falso (como $1>3$), não há solução; se ficar verdadeiro, todo o número serve.\n\n**Verificação:** testa um valor dentro e outro fora do conjunto-solução.\n\n**Erros comuns:** multiplicar só um termo pelo m.m.c.; esquecer de inverter com $a<0$; errar o sinal ao mudar de membro.",
+  "definition": "Uma inequação do 1.º grau reduz-se a $ax<b$ (ou $\\le,>,\\ge$) com $a\\ne0$.",
+  "formulas": "$$ax<b\\Rightarrow\\begin{cases}x<\\frac{b}{a}&a>0\\\\ x>\\frac{b}{a}&a<0\\end{cases}$$",
+  "worked_example": "**Exemplo 1.** $3x+2\\ge14\\Rightarrow x\\ge4$.\n\n**Exemplo 2.** $5-2x>1\\Rightarrow-2x>-4\\Rightarrow x<2$.\n\n**Exemplo 3.** $4x-3<2x+9\\Rightarrow x<6$.\n\n**Exemplo 4.** $2(x-3)\\le x+4\\Rightarrow x\\le10$.\n\n**Exemplo 5.** $\\frac{x-1}{3}\\ge\\frac{x+1}{2}\\Rightarrow2x-2\\ge3x+3\\Rightarrow x\\le-5$.\n\n**Exemplo 6.** $2x+1>2x+3$ dá $1>3$: sem solução.",
+  "guided_exercise": "Resolve connosco: **$\\dfrac{x+1}{2}-\\dfrac{x}{3}>1$.**\n\n1) Multiplica por 6: $3(x+1)-2x>6$.\n\n2) Distributiva: $3x+3-2x>6$.\n\n3) Reduz: $x+3>6$, logo $x>3$.\n\n4) Verifica com $x=4$: $2{,}5-1{,}33>1$ ✓.",
+  "independent_exercise": "Chegou a tua vez. Resolve os exercícios sem pressa e usa **Verificar** para confirmar. Se errares, não faz mal: lê a resolução passo a passo, percebe onde o raciocínio escorregou e tenta outra vez. É assim que se aprende de verdade.",
+  "challenge": "**Desafio.** Resolve $\\dfrac{2-x}{4}<\\dfrac{x}{2}-1$ e escreve a solução em forma de intervalo.",
+  "assessment": "Consideras a competência dominada quando consegues: (1) eliminar denominadores; (2) eliminar parênteses; (3) isolar x; (4) inverter o sentido quando divide por negativo; (5) detetar impossíveis e sempre verdadeiras."
+ },
+ "exercises": [
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o menor inteiro que satisfaz $5x>20$?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x > 4 → 5.",
+   "steps": [
+    "Divide por 5."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o maior inteiro que satisfaz $x+8\\le15$?",
+   "options": null,
+   "answer": {
+    "value": "7",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x ≤ 7.",
+   "steps": [
+    "Subtrai 8."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o maior inteiro que satisfaz $2x-1<7$?",
+   "options": null,
+   "answer": {
+    "value": "3",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "2x < 8 → x < 4 → 3.",
+   "steps": [
+    "Soma 1; divide por 2."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o menor inteiro que satisfaz $3x+2\\ge14$?",
+   "options": null,
+   "answer": {
+    "value": "4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "3x ≥ 12 → x ≥ 4.",
+   "steps": [
+    "Subtrai 2."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o maior inteiro que satisfaz $5-2x>1$?",
+   "options": null,
+   "answer": {
+    "value": "1",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "−2x > −4 → x < 2 → 1.",
+   "steps": [
+    "Inverte ao dividir por −2."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o maior inteiro que satisfaz $4x-3<2x+9$?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "2x < 12 → x < 6 → 5.",
+   "steps": [
+    "Passa x para a esquerda."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o maior inteiro que satisfaz $2(x-3)\\le x+4$?",
+   "options": null,
+   "answer": {
+    "value": "10",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "2x − 6 ≤ x + 4 → x ≤ 10.",
+   "steps": [
+    "Distributiva primeiro."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o maior inteiro que satisfaz $\\dfrac{x}{2}+\\dfrac{x}{3}<5$?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "5x/6 < 5 → x < 6 → 5.",
+   "steps": [
+    "Denominador comum 6."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o maior inteiro que satisfaz $\\dfrac{x-1}{3}\\ge\\dfrac{x+1}{2}$?",
+   "options": null,
+   "answer": {
+    "value": "-5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "2(x−1) ≥ 3(x+1) → 2x − 2 ≥ 3x + 3 → x ≤ −5.",
+   "steps": [
+    "Multiplica por 6 (positivo)."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "Qual é o menor inteiro que satisfaz $3(2x-1)-2(x+4)>1$?",
+   "options": null,
+   "answer": {
+    "value": "4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "6x − 3 − 2x − 8 > 1 → 4x > 12 → x > 3.",
+   "steps": [
+    "Distributiva; reduz."
+   ]
+  },
+  {
+   "type": "multiple_choice",
+   "difficulty": 3,
+   "competency": "inequacoes.primeiro_grau",
+   "statement": "A inequação $2x+1>2x+3$:",
+   "options": [
+    {
+     "id": "a",
+     "label": "não tem solução"
+    },
+    {
+     "id": "b",
+     "label": "é verdadeira para todo o x"
+    },
+    {
+     "id": "c",
+     "label": "tem solução x > 1"
+    },
+    {
+     "id": "d",
+     "label": "tem solução x < 1"
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "tolerance": 0,
+   "explanation": "Cancelando 2x fica 1 > 3, falso: conjunto vazio.",
+   "steps": [
+    "Cancela 2x."
+   ]
+  }
+ ]
+}

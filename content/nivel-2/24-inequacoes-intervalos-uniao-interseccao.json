@@ -1,0 +1,213 @@
+{
+ "subject": "inequacoes",
+ "topic_title": "Intervalos",
+ "topic_slug": "inequacoes-intervalos",
+ "lesson_title": "Intervalos reais, recta numérica, união e intersecção",
+ "lesson_slug": "inequacoes-intervalos-uniao-interseccao",
+ "summary": "Escreve soluções como intervalos e opera com união e intersecção.",
+ "minutes": 30,
+ "blocks": {
+  "introduction": "**Objetivos:** representar conjuntos na recta, escrever intervalos limitados e ilimitados e calcular uniões e intersecções. **Pré-requisitos:** inequações do 1.º grau e recta numérica.\n\nA solução de uma inequação raramente é um número. Os **intervalos** são a linguagem para a escrever de forma curta e exata.",
+  "intuition": "**Intervalos limitados** (extremos $a<b$):\n\n$$\\begin{array}{lll}[a,b]&a\\le x\\le b&\\text{fechado}\\\\ ]a,b[&a<x<b&\\text{aberto}\\\\ [a,b[&a\\le x<b&\\text{semiaberto}\\\\ ]a,b]&a<x\\le b&\\text{semiaberto}\\end{array}$$\n\nParêntese reto **para dentro** (ou fechado) **inclui** o extremo; **para fora** (ou aberto) **exclui**.\n\n**Intervalos ilimitados:** $]a,+\\infty[$ é $x>a$; $]-\\infty,b]$ é $x\\le b$. O infinito nunca é incluído.\n\n**Na recta numérica:** bolinha cheia = incluído; bolinha vazia = excluído.\n\n**Intersecção** $A\\cap B$: números que estão em **ambos**. Exemplo: $[1,8]\\cap]4,12[=]4,8]$.\n\n**União** $A\\cup B$: números que estão em **pelo menos um**. Exemplo: $[1,4]\\cup[3,9]=[1,9]$.\n\n**Diferença** $A\\setminus B$: estão em $A$ mas não em $B$.\n\n**Dica:** desenha os dois conjuntos em rectas paralelas e olha para o que fica sobreposto (intersecção) ou coberto (união).\n\n**Erros comuns:** incluir o infinito; trocar ‘e’ (intersecção) por ‘ou’ (união); esquecer que o extremo excluído não conta.",
+  "definition": "Um **intervalo** é um conjunto de números reais entre dois extremos. **$A\\cap B$**: elementos comuns. **$A\\cup B$**: elementos de $A$ ou de $B$.",
+  "formulas": "$$x>a\\leftrightarrow]a,+\\infty[\\qquad x\\le b\\leftrightarrow]-\\infty,b]\\qquad a\\le x<b\\leftrightarrow[a,b[$$",
+  "worked_example": "**Exemplo 1.** $[2,7]$ tem os inteiros 2, 3, 4, 5, 6, 7.\n\n**Exemplo 2.** $]1,5[$ tem os inteiros 2, 3, 4.\n\n**Exemplo 3.** $[1,8]\\cap]4,12[=]4,8]$.\n\n**Exemplo 4.** $[1,4]\\cup[3,9]=[1,9]$.\n\n**Exemplo 5.** $x>3$ ou $x\\le-1$: $]-\\infty,-1]\\cup]3,+\\infty[$.\n\n**Exemplo 6.** $]-1,5]\\setminus[2,9[=]-1,2[$.",
+  "guided_exercise": "Resolve connosco: **$A=]-2,4]$ e $B=[1,7[$. Calcula $A\\cap B$ e $A\\cup B$.**\n\n1) Desenha as duas rectas.\n\n2) Em ambos: de 1 (incluído, está em $B$) até 4 (incluído, está em $A$): $A\\cap B=[1,4]$.\n\n3) Cobertos por algum: de $-2$ (excluído) até 7 (excluído): $A\\cup B=]-2,7[$.",
+  "independent_exercise": "Chegou a tua vez. Resolve os exercícios sem pressa e usa **Verificar** para confirmar. Se errares, não faz mal: lê a resolução passo a passo, percebe onde o raciocínio escorregou e tenta outra vez. É assim que se aprende de verdade.",
+  "challenge": "**Desafio.** Escreve em forma de intervalos a solução de $x\\le1$ ou $x>5$ e de $x>-2$ e $x<3$. Qual é uma união e qual é uma intersecção?",
+  "assessment": "Consideras a competência dominada quando consegues: (1) ler e escrever intervalos; (2) distinguir extremo incluído e excluído; (3) representar na recta; (4) calcular intersecção; (5) calcular união e diferença."
+ },
+ "exercises": [
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.intervalos",
+   "statement": "Quantos inteiros pertencem ao intervalo $[2,7]$?",
+   "options": null,
+   "answer": {
+    "value": "6",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "2, 3, 4, 5, 6, 7.",
+   "steps": [
+    "Extremos incluídos."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.intervalos",
+   "statement": "Quantos inteiros pertencem ao intervalo $]1,5[$?",
+   "options": null,
+   "answer": {
+    "value": "3",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "2, 3, 4.",
+   "steps": [
+    "Extremos excluídos."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.intervalos",
+   "statement": "Qual é o menor inteiro de $]-3,2]$?",
+   "options": null,
+   "answer": {
+    "value": "-2",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "−3 está excluído, logo −2.",
+   "steps": [
+    "Parêntese reto virado para fora exclui."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.intervalos",
+   "statement": "Quantos inteiros pertencem a $[-3,2[$?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "−3, −2, −1, 0, 1.",
+   "steps": [
+    "Inclui −3; exclui 2."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.intervalos",
+   "statement": "Sejam $A=[1,8]$ e $B=]4,12[$. Quantos inteiros tem $A\\cap B$?",
+   "options": null,
+   "answer": {
+    "value": "4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "A∩B = ]4,8] → 5, 6, 7, 8.",
+   "steps": [
+    "Intersecção: em ambos."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.intervalos",
+   "statement": "Sejam $A=[1,4]$ e $B=[3,9]$. Quantos inteiros tem $A\\cup B$?",
+   "options": null,
+   "answer": {
+    "value": "9",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "A∪B = [1,9]: 9 inteiros.",
+   "steps": [
+    "União: em pelo menos um."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.intervalos",
+   "statement": "Quantos inteiros tem $]-\\infty,3[\\,\\cap\\,[-2,+\\infty[$?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "[−2,3[ → −2, −1, 0, 1, 2.",
+   "steps": [
+    "Intersecção dá [−2,3[."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.intervalos",
+   "statement": "Sejam $A=]-1,5]$ e $B=[2,9[$. Quantos inteiros pertencem a $A$ mas não a $B$?",
+   "options": null,
+   "answer": {
+    "value": "2",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "A tem 0..5; B tem 2..8; fica 0 e 1.",
+   "steps": [
+    "Diferença A \\ B."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.intervalos",
+   "statement": "Qual é o menor inteiro de $]-\\infty,2]\\cap[-1,+\\infty[$?",
+   "options": null,
+   "answer": {
+    "value": "-1",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "A intersecção é [−1,2]; menor inteiro −1.",
+   "steps": [
+    "Intersecção."
+   ]
+  },
+  {
+   "type": "multiple_choice",
+   "difficulty": 3,
+   "competency": "inequacoes.intervalos",
+   "statement": "O conjunto $\\{x: x>3\\ \\text{ou}\\ x\\le-1\\}$ escreve-se:",
+   "options": [
+    {
+     "id": "a",
+     "label": "$]-\\infty,-1]\\cup]3,+\\infty[$"
+    },
+    {
+     "id": "b",
+     "label": "$]-\\infty,-1]\\cap]3,+\\infty[$"
+    },
+    {
+     "id": "c",
+     "label": "$[-1,3]$"
+    },
+    {
+     "id": "d",
+     "label": "$]-1,3[$"
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "tolerance": 0,
+   "explanation": "‘ou’ corresponde a união; nenhum número é simultaneamente > 3 e ≤ −1.",
+   "steps": [
+    "ou = união."
+   ]
+  },
+  {
+   "type": "true_false",
+   "difficulty": 2,
+   "competency": "inequacoes.intervalos",
+   "statement": "O intervalo $[2,5]$ contém o número 5.",
+   "options": null,
+   "answer": {
+    "boolean": true
+   },
+   "tolerance": 0,
+   "explanation": "O parêntese reto fechado inclui o extremo.",
+   "steps": [
+    "Reto para dentro inclui."
+   ]
+  }
+ ]
+}

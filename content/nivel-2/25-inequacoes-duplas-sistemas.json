@@ -1,0 +1,213 @@
+{
+ "subject": "inequacoes",
+ "topic_title": "Inequações duplas e sistemas",
+ "topic_slug": "inequacoes-sistemas",
+ "lesson_title": "Inequações duplas e sistemas de inequações",
+ "lesson_slug": "inequacoes-duplas-sistemas",
+ "summary": "Resolve inequações duplas e sistemas de inequações com intervalos.",
+ "minutes": 30,
+ "blocks": {
+  "introduction": "**Objetivos:** resolver inequações duplas, resolver sistemas pela intersecção das soluções e reconhecer sistemas impossíveis. **Pré-requisitos:** inequações do 1.º grau e intervalos.\n\nQuando se exigem **duas condições ao mesmo tempo** (por exemplo, a nota entre 10 e 14), aparecem as inequações duplas e os sistemas.",
+  "intuition": "**Inequação dupla** $a<f(x)\\le b$: aplica a mesma operação aos **três membros**. Exemplo: $1<2x+1\\le9$. Subtrai 1: $0<2x\\le8$. Divide por 2: $0<x\\le4$. Solução $]0,4]$.\n\n**Sistema de inequações:** resolve **cada** inequação e calcula a **intersecção** das soluções (todas têm de ser verdadeiras).\n\nExemplo: $\\begin{cases}x+2>5\\\\x-1<6\\end{cases}$. A primeira dá $x>3$; a segunda $x<7$. Solução $]3,7[$.\n\n**Sistema impossível:** $x>5$ e $x<2$ não têm números em comum; solução $\\emptyset$.\n\n**Atenção ao sinal:** ao dividir **os três membros** por um número negativo, inverte os **dois** sinais de desigualdade e troca a ordem dos extremos. Exemplo: $-6<-2x\\le4\\Rightarrow3>x\\ge-2$, isto é, $-2\\le x<3$.\n\n**Verificação:** testa um número no intervalo-solução em **todas** as condições.\n\n**Erros comuns:** aplicar a operação só ao membro do meio; fazer a união em vez da intersecção; esquecer de inverter.",
+  "definition": "Um **sistema de inequações** exige que todas as inequações sejam verdadeiras ao mesmo tempo: a solução é a **intersecção** das soluções.",
+  "formulas": "$$S=S_1\\cap S_2\\qquad a<f(x)<b\\iff f(x)>a\\ \\text{e}\\ f(x)<b$$",
+  "worked_example": "**Exemplo 1.** $1<2x+1\\le9\\Rightarrow0<x\\le4$.\n\n**Exemplo 2.** $\\begin{cases}x+2>5\\\\x-1<6\\end{cases}\\Rightarrow]3,7[$.\n\n**Exemplo 3.** $-3\\le2x-1<7\\Rightarrow-1\\le x<4$.\n\n**Exemplo 4.** $\\begin{cases}3x-2>x+4\\\\5-x>-1\\end{cases}\\Rightarrow x>3\\text{ e }x<6$.\n\n**Exemplo 5.** $\\begin{cases}x>5\\\\x<2\\end{cases}$: impossível.\n\n**Exemplo 6.** $-5<3x+1\\le10\\Rightarrow-2<x\\le3$.",
+  "guided_exercise": "Resolve connosco: **$\\begin{cases}2x-3\\ge1\\\\x+5<12\\end{cases}$.**\n\n1) Primeira: $2x\\ge4$, $x\\ge2$.\n\n2) Segunda: $x<7$.\n\n3) Intersecção: $[2,7[$.\n\n4) Inteiros: 2, 3, 4, 5, 6.",
+  "independent_exercise": "Chegou a tua vez. Resolve os exercícios sem pressa e usa **Verificar** para confirmar. Se errares, não faz mal: lê a resolução passo a passo, percebe onde o raciocínio escorregou e tenta outra vez. É assim que se aprende de verdade.",
+  "challenge": "**Desafio.** O preço $p$ de um produto tem de estar entre 2 000 Kz (inclusive) e 3 500 Kz (exclusive), mas depois de um desconto de 10% (isto é, $0{,}9p$) tem de ser no máximo 2 700 Kz. Escreve o sistema e resolve-o.",
+  "assessment": "Consideras a competência dominada quando consegues: (1) resolver inequação dupla pelos três membros; (2) resolver cada inequação de um sistema; (3) calcular a intersecção; (4) reconhecer sistema impossível; (5) escrever a solução em intervalo."
+ },
+ "exercises": [
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.sistemas",
+   "statement": "Qual é o menor inteiro que satisfaz $-1<x<4$?",
+   "options": null,
+   "answer": {
+    "value": "0",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "Os inteiros são 0, 1, 2, 3.",
+   "steps": [
+    "−1 está excluído."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.sistemas",
+   "statement": "Quantos inteiros satisfazem $2\\le x<6$?",
+   "options": null,
+   "answer": {
+    "value": "4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "2, 3, 4, 5.",
+   "steps": [
+    "Inclui 2; exclui 6."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 1,
+   "competency": "inequacoes.sistemas",
+   "statement": "Quantos inteiros satisfazem $x>2$ e $x<5$?",
+   "options": null,
+   "answer": {
+    "value": "2",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "3 e 4.",
+   "steps": [
+    "Intersecção."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.sistemas",
+   "statement": "Quantos inteiros satisfazem $1<2x+1\\le9$?",
+   "options": null,
+   "answer": {
+    "value": "4",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "0 < 2x ≤ 8 → 0 < x ≤ 4: 1, 2, 3, 4.",
+   "steps": [
+    "Subtrai 1 aos três membros."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.sistemas",
+   "statement": "Quantos inteiros satisfazem o sistema $\\begin{cases}x+2>5\\\\x-1<6\\end{cases}$?",
+   "options": null,
+   "answer": {
+    "value": "3",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x > 3 e x < 7: 4, 5, 6.",
+   "steps": [
+    "Resolve cada uma."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.sistemas",
+   "statement": "Quantos inteiros satisfazem $\\begin{cases}2x-1>3\\\\x+4\\le9\\end{cases}$?",
+   "options": null,
+   "answer": {
+    "value": "3",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x > 2 e x ≤ 5: 3, 4, 5.",
+   "steps": [
+    "Resolve cada uma."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 2,
+   "competency": "inequacoes.sistemas",
+   "statement": "Quantos inteiros satisfazem $-3\\le2x-1<7$?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "−2 ≤ 2x < 8 → −1 ≤ x < 4: −1, 0, 1, 2, 3.",
+   "steps": [
+    "Soma 1 aos três membros."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.sistemas",
+   "statement": "Quantos inteiros satisfazem $\\begin{cases}3x-2>x+4\\\\5-x>-1\\end{cases}$?",
+   "options": null,
+   "answer": {
+    "value": "2",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "x > 3 e x < 6: 4, 5.",
+   "steps": [
+    "2x > 6; −x > −6."
+   ]
+  },
+  {
+   "type": "numeric",
+   "difficulty": 3,
+   "competency": "inequacoes.sistemas",
+   "statement": "Qual é a soma dos inteiros que satisfazem $-5<3x+1\\le10$?",
+   "options": null,
+   "answer": {
+    "value": "5",
+    "accepted": []
+   },
+   "tolerance": 0,
+   "explanation": "−6 < 3x ≤ 9 → −2 < x ≤ 3: −1, 0, 1, 2, 3; soma 5.",
+   "steps": [
+    "Isola x nos três membros."
+   ]
+  },
+  {
+   "type": "true_false",
+   "difficulty": 2,
+   "competency": "inequacoes.sistemas",
+   "statement": "O sistema $\\begin{cases}x>5\\\\x<2\\end{cases}$ não tem solução.",
+   "options": null,
+   "answer": {
+    "boolean": true
+   },
+   "tolerance": 0,
+   "explanation": "Nenhum número é maior que 5 e menor que 2 ao mesmo tempo.",
+   "steps": [
+    "Intersecção vazia."
+   ]
+  },
+  {
+   "type": "multiple_choice",
+   "difficulty": 3,
+   "competency": "inequacoes.sistemas",
+   "statement": "A solução do sistema $\\begin{cases}x\\ge-2\\\\x<3\\end{cases}$ é:",
+   "options": [
+    {
+     "id": "a",
+     "label": "$[-2,3[$"
+    },
+    {
+     "id": "b",
+     "label": "$]-2,3]$"
+    },
+    {
+     "id": "c",
+     "label": "$]-2,3[$"
+    },
+    {
+     "id": "d",
+     "label": "$[-2,3]$"
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "tolerance": 0,
+   "explanation": "Inclui −2, exclui 3.",
+   "steps": [
+    "Intersecção dos dois intervalos."
+   ]
+  }
+ ]
+}
